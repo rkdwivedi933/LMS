@@ -31,7 +31,7 @@ app.use(
 
 
 // middleware
-// app.use(cors());
+
 app.use(
   cors({
     origin: "*",
